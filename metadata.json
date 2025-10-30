@@ -1,0 +1,5 @@
+{
+  "name": "AI Fashion Designer & Virtual Try-On",
+  "description": "An AI-powered application to generate unique fashion designs using text prompts and virtually try them on using an uploaded photo.",
+  "requestFramePermissions": []
+}
